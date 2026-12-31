@@ -1,0 +1,11 @@
+{
+  "appId": "com.alawwal.edu",
+  "appName": "الأول التعليمية",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

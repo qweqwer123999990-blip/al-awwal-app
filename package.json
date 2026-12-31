@@ -1,0 +1,22 @@
+{
+  "name": "al-awwal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AL-AWWAL educational platform (الأول التعليمية)",
+  "scripts": {
+    "prepare-www": "node prepare-www.js",
+    "sync": "node prepare-www.js && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/device": "^6.0.0",
+    "@capacitor/filesystem": "^6.0.0",
+    "@capacitor/network": "^6.0.0",
+    "@fontsource/cairo": "^5.1.0",
+    "@supabase/supabase-js": "2.45.4"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}
